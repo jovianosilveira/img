@@ -1,13 +1,19 @@
+<p align="center">
+  <img src="capa.jpg" alt="As imagens da Fábrica: capa, propaganda e foto usadas nos Leia-me dos projetos abertos">
+</p>
+
 # img
 
 [![](https://img.shields.io/badge/Autor-Joviano_Silveira-red.svg)](https://www.joviano.com/)
 [![](https://img.shields.io/badge/Mentoria-F%C3%A1brica_de_Apps-orange.svg)](https://link.joviano.com/gh-img)
 [![](https://img.shields.io/badge/Linkedin-blue.svg)](https://www.linkedin.com/in/jovianosilveira/)
-[![](https://img.shields.io/badge/Youtube-red.svg)](https://www.youtube.com/jovianosilveira)
+[![](https://img.shields.io/badge/Youtube-red.svg)](https://www.youtube.com/@jovianosilveira)
 [![](https://img.shields.io/badge/Instagram-blueviolet.svg)](https://www.instagram.com/jovi.silveira/)
 [![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
 
 Imagens usadas nos trabalhos abertos do Joviano Silveira: Leia-me de outros repositórios, notebooks das lives, capas de cursos e páginas.
+
+Faz parte do [ia-projetos](https://github.com/jovianosilveira/ia-projetos), o índice dos projetos abertos do Joviano Silveira.
 
 Este repositório é público de propósito. Quem abre um Leia-me no GitHub não está logado, e o navegador busca a imagem sem senha: se este repositório fosse privado, as imagens apareceriam quebradas para todo mundo.
 
@@ -121,3 +127,7 @@ Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e co
 | `site`, `wanke` | Imagens avulsas de trabalhos antigos |
 
 Na raiz ficam os arquivos mais antigos: os logos das redes (`joviano-silveira-*-logo.png`), fundos (`background*`) e imagens de aulas.
+
+## Licença
+
+As imagens deste repositório são da marca Fábrica de Apps e do Joviano Silveira e não estão sob licença aberta: use só para apontar para os projetos e para a mentoria dele. Todos os direitos reservados.

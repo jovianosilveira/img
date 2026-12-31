@@ -5,6 +5,7 @@
 [![](https://img.shields.io/badge/Linkedin-blue.svg)](https://www.linkedin.com/in/jovianosilveira/)
 [![](https://img.shields.io/badge/Youtube-red.svg)](https://www.youtube.com/jovianosilveira)
 [![](https://img.shields.io/badge/Instagram-blueviolet.svg)](https://www.instagram.com/jovi.silveira/)
+[![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
 
 Imagens usadas nos trabalhos abertos do Joviano Silveira: Leia-me de outros repositórios, notebooks das lives, capas de cursos e páginas.
 
@@ -34,16 +35,31 @@ A pasta [`fabrica-de-apps`](fabrica-de-apps) guarda a propaganda da mentoria que
   <a href="https://link.joviano.com/gh-img"><img src="fabrica-de-apps/propaganda.jpg" alt="Fábrica de Apps, mentoria com Joviano Silveira: construa o seu app com IA, do problema real até o ar, com o método GENESIS"></a>
 </p>
 
-<p align="center">
-  <img src="fabrica-de-apps/quem-criou.jpg" alt="Joviano Silveira, quem criou a Fábrica de Apps: educador, criador, sempre aprendiz, trabalha com dados de contabilidade desde 2006 e é Microsoft MVP em Data Platform desde 2022">
-</p>
-
 **[Conheça a mentoria Fábrica de Apps](https://link.joviano.com/gh-img)**
+
+### Quem criou a Fábrica de Apps
+
+<img src="fabrica-de-apps/joviano-redondo.png" alt="Joviano Silveira, o Jovi" width="140" align="left">
+
+**Joviano Silveira, o Jovi** · educador, criador, sempre aprendiz
+
+Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e controladoria. Fundou a Black Eagle, escola de Excel, Power Query, SQL, Power BI e Python, e é Microsoft MVP em Data Platform desde 2022. Em 2026 criou a Mentoria Fábrica de Apps e o método GENESIS, para construir sistemas com IA.
+
+[![](https://img.shields.io/badge/Mentoria-F%C3%A1brica_de_Apps-orange.svg)](https://link.joviano.com/gh-img)
+[![](https://img.shields.io/badge/Nossa_hist%C3%B3ria-joviano.com-red.svg)](https://www.joviano.com/sobre)
+[![](https://img.shields.io/badge/Linkedin-blue.svg)](https://www.linkedin.com/in/jovianosilveira/)
+[![](https://img.shields.io/badge/Youtube-red.svg)](https://www.youtube.com/@jovianosilveira)
+[![](https://img.shields.io/badge/Instagram-blueviolet.svg)](https://www.instagram.com/jovi.silveira/)
+[![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
+
+<br clear="left">
 
 | Arquivo | O que é |
 |---|---|
 | `propaganda.jpg` | Faixa da mentoria: logo, chamada, método GENESIS e o endereço da vitrine |
-| `quem-criou.jpg` | Quem criou a Fábrica: foto, nome e uma bio curta do Joviano |
+| `joviano-redondo.png` | Foto redonda do Joviano, borda laranja e fundo transparente: vai no bloco Quem criou |
+| `joviano-quadrado.jpg` | Foto quadrada do Joviano |
+| `quem-criou.jpg` | Quem criou em faixa escura, versão antiga que saiu dos Leia-me |
 | `genesis-nuvem.jpg` | A nuvem do GENESIS, sozinha |
 | `fabrica-de-apps-logo.png` | Logo da Fábrica de Apps para fundo claro |
 | `fabrica-de-apps-logo-branco.png` | Logo da Fábrica de Apps para fundo escuro |
@@ -72,11 +88,24 @@ Troque `gh-NOME` pelo código do link curto do repositório:
   <a href="https://link.joviano.com/gh-NOME"><img src="https://raw.githubusercontent.com/jovianosilveira/img/master/fabrica-de-apps/propaganda.jpg" alt="Fábrica de Apps, mentoria com Joviano Silveira: construa o seu app com IA, do problema real até o ar, com o método GENESIS"></a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jovianosilveira/img/master/fabrica-de-apps/quem-criou.jpg" alt="Joviano Silveira, quem criou a Fábrica de Apps: educador, criador, sempre aprendiz, trabalha com dados de contabilidade desde 2006 e é Microsoft MVP em Data Platform desde 2022">
-</p>
-
 **[Conheça a mentoria Fábrica de Apps](https://link.joviano.com/gh-NOME)**
+
+### Quem criou a Fábrica de Apps
+
+<img src="https://raw.githubusercontent.com/jovianosilveira/img/master/fabrica-de-apps/joviano-redondo.png" alt="Joviano Silveira, o Jovi" width="140" align="left">
+
+**Joviano Silveira, o Jovi** · educador, criador, sempre aprendiz
+
+Trabalha com dados de contabilidade desde 2006, entre indústria, auditoria e controladoria. Fundou a Black Eagle, escola de Excel, Power Query, SQL, Power BI e Python, e é Microsoft MVP em Data Platform desde 2022. Em 2026 criou a Mentoria Fábrica de Apps e o método GENESIS, para construir sistemas com IA.
+
+[![](https://img.shields.io/badge/Mentoria-F%C3%A1brica_de_Apps-orange.svg)](https://link.joviano.com/gh-NOME)
+[![](https://img.shields.io/badge/Nossa_hist%C3%B3ria-joviano.com-red.svg)](https://www.joviano.com/sobre)
+[![](https://img.shields.io/badge/Linkedin-blue.svg)](https://www.linkedin.com/in/jovianosilveira/)
+[![](https://img.shields.io/badge/Youtube-red.svg)](https://www.youtube.com/@jovianosilveira)
+[![](https://img.shields.io/badge/Instagram-blueviolet.svg)](https://www.instagram.com/jovi.silveira/)
+[![](https://img.shields.io/badge/TikTok-black.svg)](https://www.tiktok.com/@jovi.silveira)
+
+<br clear="left">
 ```
 
 ## O que tem nas outras pastas
